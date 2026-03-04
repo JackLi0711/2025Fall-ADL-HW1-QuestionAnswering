@@ -1,0 +1,9 @@
+Check/
+Data/
+Reference/
+Result/
+Submission/
+
+.vscode/
+
+*__pycache__/
